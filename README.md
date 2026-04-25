@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there, I'm Mokgadi 👋
+
+Second year Mathematical Sciences student @ University of Limpopo.
+Majoring in statistics and Computer Science.
+Cybersecurity enthusiast | MWR CyberSec Virtual Intern 2026
 
 <!--
 **Mokgadi-Malemahlolo/Mokgadi-Malemahlolo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -6,11 +10,9 @@
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛡️ MWR CyberSec Virtual Internship — 16-week programme covering web app pentesting
+- 📚 Building my foundations in ethical hacking and security concepts
+- 🔢 Applying statistics and data analysis in security contexts
+
+📍 Polokwane, South Africa  
+📬 Open to cybersecurity opportunities
