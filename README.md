@@ -1,18 +1,9 @@
-## Hi there, I'm Mokgadi 👋
 
-Second year Mathematical Sciences student @ University of Limpopo.
-Majoring in statistics and Computer Science.
-Cybersecurity enthusiast | MWR CyberSec Virtual Intern 2026
+## Hi, I’m Mokgadi 👋
 
-<!--
-**Mokgadi-Malemahlolo/Mokgadi-Malemahlolo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a full-stack developer based in Polokwane, South Africa. I build web applications through (https://mocodeswebs.co.za) 
+  , and I’m currently working with PHP, Laravel and MySQL.
 
-Here are some ideas to get you started:
+My background is in mathematical sciences at the University of Limpopo, with a focus on statistics and computer science. My MWR CyberSec Virtual Internship gave me hands-on experience in web application security.
 
-- 🔭 I’m currently working on ...
-- 🛡️ MWR CyberSec Virtual Internship — 16-week programme covering web app pentesting
-- 📚 Building my foundations in ethical hacking and security concepts
-- 🔢 Applying statistics and data analysis in security contexts
-
-📍 Polokwane, South Africa  
-📬 Open to cybersecurity opportunities
+I care about building software I can explain, test and maintain.
